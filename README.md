@@ -1,5 +1,7 @@
 # 花驛 Sophia Florist (`flowersmoments`)｜官方課程與商業合作網站
 
+🌐 **官方網站網址**：[https://pdauser123-art.github.io/flowersmoments/](https://pdauser123-art.github.io/flowersmoments/)
+
 本儲存庫（Repository 名稱：**`flowersmoments`**，與花驛官方 Instagram [@flowersmoments](https://www.instagram.com/flowersmoments?igsh=aW81djhvcmN3bTk5) 同名）為 **花驛 Sophia Florist（主理花藝師：鄭家俞）** 之官方教學與業務推廣網站。
 
 採用**全自動裝置偵測響應式架構（Auto-Responsive Mobile, Tablet & Desktop）**，當學員或客戶用手機（包含 LINE、Instagram、Facebook 內建瀏覽器、Safari、Chrome）、平板或電腦點開網址時，系統會 **100% 自動適應螢幕並切換最佳版面**，完全不需手動按任何切換按鈕。
@@ -61,5 +63,7 @@
 * **主理花藝師**：鄭家俞 Sophia Florist（花驛 Sophia Florist）
 
 * **上課教室**：台東教室（Fun Trip - 福美海景渡假民宿）、高雄教室、屏東教室
+
+* **官方網站**：[花驛 Sophia Florist 官方網站](https://pdauser123-art.github.io/flowersmoments/)（[AI 網站導覽 llms.txt](https://pdauser123-art.github.io/flowersmoments/llms.txt)｜[Sitemap](https://pdauser123-art.github.io/flowersmoments/sitemap.xml)）
 
 * **社群連結**：[官方 LINE (@xgv4722f)](https://lin.ee/sOsB2Bd)｜[花驛 Facebook 粉專](https://www.facebook.com/share/1DgaoyHLLE/)｜[Instagram (@flowersmoments)](https://www.instagram.com/flowersmoments?igsh=aW81djhvcmN3bTk5)

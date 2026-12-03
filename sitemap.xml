@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pdauser123-art.github.io/flowersmoments/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pdauser123-art.github.io/flowersmoments/images/cover.jpg</image:loc>
+      <image:title>花驛 Sophia Florist｜自然光與山海花藝教學作品</image:title>
+      <image:caption>花驛 Sophia Florist（主理花藝師：鄭家俞）於台東、高雄、屏東教室隔週常態開課之花藝實拍代表作</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pdauser123-art.github.io/flowersmoments/llms.txt</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
