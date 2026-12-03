@@ -37,7 +37,7 @@
   <!-- Google Fonts：雜誌編輯風襯線與無襯線字體組合 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     /* =========================================================================
        花驛 Sophia Florist — Editorial Botanical v2（精校雜誌編輯風）
@@ -51,10 +51,10 @@
       --bg-cream: #FAF7F2;
       --bg-beige: #F3EFE7;
       --bg-card: #FFFFFF;
-      --text-main: #3A3F3B;
-      --text-ink: #2C342E;
-      --text-muted: #6C7069;
-      --text-light: #969891;
+      --text-main: #2F3330;
+      --text-ink: #222924;
+      --text-muted: #5C605A;
+      --text-light: #8A8C85;
       --sage-main: #5E7562;
       --sage-dark: #495E4D;
       --sage-soft: #EEF2EE;
@@ -67,9 +67,9 @@
       --shadow-soft: 0 6px 24px rgba(44, 52, 46, 0.045);
       --shadow-hover: 0 12px 32px rgba(44, 52, 46, 0.085);
       --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
-      --font-serif: "Noto Serif TC", "Songti TC", "STSong", serif;
-      --font-editorial-en: "Instrument Serif", "Noto Serif TC", serif;
-      --font-sans: "Noto Sans TC", "Plus Jakarta Sans", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+      --font-editorial-en: "Noto Serif TC", Georgia, serif;
+      --font-sans: "PingFang TC", "Hiragino Sans GB", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     * {
@@ -89,18 +89,16 @@
       background-color: var(--bg-cream);
       color: var(--text-main);
       line-height: 1.82;
-      font-size: 15.5px;
+      font-size: 16px;
       font-weight: 400;
-      letter-spacing: 0.03em;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
+      letter-spacing: 0.02em;
       overflow-x: hidden;
     }
 
     h1, h2, h3, h4, .serif-title {
       font-family: var(--font-serif);
-      font-weight: 500;
-      letter-spacing: 0.06em;
+      font-weight: 600;
+      letter-spacing: 0.05em;
       color: var(--text-ink);
       line-height: 1.42;
     }
@@ -1555,18 +1553,19 @@
     }
 
     @media (max-width: 768px) {
-      body {
-        padding-bottom: 66px;
+      header {
+        position: relative;
       }
       .nav-container {
-        padding: 11px 18px;
+        padding: 11px 16px;
       }
       .nav-links {
         display: none;
       }
-      /* 隱藏手機版頁首重複的「LINE 諮詢」按鈕，統一由底部常駐快捷列呈現 */
-      .nav-actions {
-        display: none !important;
+      .nav-actions .btn {
+        padding: 7px 14px !important;
+        min-height: 36px;
+        font-size: 0.8rem !important;
       }
       .mobile-quick-nav {
         display: flex;
@@ -1697,12 +1696,9 @@
         gap: 24px;
       }
 
-      /* 手機版以底部常駐快捷列取代右下角浮動鈕 */
-      .floating-form-cta {
-        display: none !important;
-      }
+      /* 手機版不固定底部列，讓整個畫面視線完整開闊 */
       .mobile-bottom-bar {
-        display: flex;
+        display: none !important;
       }
     }
   </style>
